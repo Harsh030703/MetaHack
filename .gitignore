@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+uv.lock.tmp
+support_ops_openenv_hf_space_ready/
+*.egg-info/
